@@ -1,0 +1,5 @@
+/bin/
+*.exe
+.DS_Store
+imageset-config.yaml
+cluster-snapshot/
